@@ -96,7 +96,7 @@
 - **CLI Agent（命令列代理）**：在 terminal 裡讀檔、改檔、執行工具的 Agent。它不是 API Provider，也不是單一模型。
 
   > **API** is like a **waiter**, who helps you go get your pancakes from the kitchen and deliver to you.
-  > Real life example: If a travel app shows you flight prices from ten different airlines all on one screen, how do you think the travel app gets those prices without owning any airplanes? They go fetch data from those airlines’s computer and ask for the price, then bring the price back to your screen.
+  > Real life example: If a travel app shows you flight prices from ten different airlines all on one screen, how do you think the travel app gets those prices without owning any airplanes? API go fetch data from those airlines’s computer and ask for the price, then bring the price back to your screen.
 
 
 ## 📚 必讀與官方起點
